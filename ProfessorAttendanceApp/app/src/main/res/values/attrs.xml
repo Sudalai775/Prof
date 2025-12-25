@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Declare attributes referenced by themes/styles to satisfy aapt linking -->
+    <attr name="colorBackground" format="color"/>
+    <attr name="colorBackgroundFloating" format="color"/>
+</resources>

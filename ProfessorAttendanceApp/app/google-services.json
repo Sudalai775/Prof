@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "570549268304",
+    "project_id": "professorattendance",
+    "firebase_url": "",
+    "storage_bucket": ""
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570549268304:android:professorattendanceapp",
+        "android_client_info": {
+          "package_name": "com.professor.attendance",
+          "certificate_hash": [
+            "398f5c993f5ad704ceb425d6953f584e9acc3d90"
+          ]
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "570549268304-1531uitfd428m44rafbapcukodhqgggu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.professor.attendance",
+            "certificate_hash": [
+              "398f5c993f5ad704ceb425d6953f584e9acc3d90"
+            ]
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
